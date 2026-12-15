@@ -1,17 +1,17 @@
 {
-  "name": "everything-mcp-server",
+  "name": "dsh-everything-search-mcp",
   "version": "0.2.1",
   "type": "module",
   "description": "Fast Windows file search MCP server powered by Everything",
   "mcpName": "io.github.EcRal5t/everything-search-mcp",
-  "author": "EcRal5t",
+  "author": "acgmn",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/EcRal5t/everything-search-mcp.git"
+    "url": "git+https://github.com/ACGNnsj/everything-search-mcp-continued.git"
   },
-  "homepage": "https://github.com/EcRal5t/everything-search-mcp#readme",
+  "homepage": "https://github.com/ACGNnsj/everything-search-mcp-continued#readme",
   "bugs": {
-    "url": "https://github.com/EcRal5t/everything-search-mcp/issues"
+    "url": "https://github.com/ACGNnsj/everything-search-mcp-continued/issues"
   },
   "keywords": [
     "mcp",
@@ -39,7 +39,7 @@
   },
   "license": "MIT",
   "bin": {
-    "everything-mcp-server": "src/cli.js"
+    "dsh-everything-search-mcp": "src/cli.js"
   },
   "files": [
     "src/",

@@ -28,7 +28,7 @@ Manual alternative: add this row to the profile's `cordis.patch.yml`:
         serverName: everything
         transport: stdio
         command: npx
-        args: ['-y', 'everything-mcp-server']
+        args: ['-y', 'dsh-everything-search-mcp']
 ```
 
 ## Requirements

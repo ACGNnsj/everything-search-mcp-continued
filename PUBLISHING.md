@@ -2,7 +2,7 @@
 
 Source: https://github.com/EcRal5t/everything-search-mcp
 
-npm package: `everything-mcp-server`
+npm package: `dsh-everything-search-mcp`
 
 MCP Registry name: `io.github.EcRal5t/everything-search-mcp`
 
@@ -29,7 +29,7 @@ npm publish
 Verify in a clean terminal:
 
 ```powershell
-npx -y everything-mcp-server doctor
+npx -y dsh-everything-search-mcp doctor
 ```
 
 ## Publish to the MCP Registry

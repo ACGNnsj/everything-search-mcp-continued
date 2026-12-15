@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "everything-mcp-server",
+      "identifier": "dsh-everything-search-mcp",
       "version": "0.2.0",
       "transport": {
         "type": "stdio"

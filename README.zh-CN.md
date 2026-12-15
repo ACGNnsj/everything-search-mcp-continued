@@ -28,13 +28,13 @@ Windows 下按以下示例，通过 `cmd.exe` 启动 `npx`。选择对应客户�
 ```toml
 [mcp_servers.everything]
 command = "cmd.exe"
-args = ["/d", "/c", "npx", "-y", "everything-mcp-server"]
+args = ["/d", "/c", "npx", "-y", "dsh-everything-search-mcp"]
 ```
 
 或通过 Codex CLI 命令行添加：
 
 ```powershell
-codex mcp add everything -- cmd.exe /d /c npx -y everything-mcp-server
+codex mcp add everything -- cmd.exe /d /c npx -y dsh-everything-search-mcp
 ```
 
 </details>
@@ -50,7 +50,7 @@ codex mcp add everything -- cmd.exe /d /c npx -y everything-mcp-server
   "mcp": {
     "everything": {
       "type": "local",
-      "command": ["cmd.exe", "/d", "/c", "npx", "-y", "everything-mcp-server"]
+      "command": ["cmd.exe", "/d", "/c", "npx", "-y", "dsh-everything-search-mcp"]
     }
   }
 }
@@ -89,7 +89,7 @@ dsh plugin --profile <profile> add github:EcRal5t/everything-search-mcp#path:/pl
         serverName: everything
         transport: stdio
         command: npx
-        args: ['-y', 'everything-mcp-server']
+        args: ['-y', 'dsh-everything-search-mcp']
 ```
 
 DSH 直接 spawn 命令，不需要 `cmd.exe` 包装。配置包本身见 [`plugins/dsh-everything-mcp`](plugins/dsh-everything-mcp)。
@@ -106,7 +106,7 @@ DSH 直接 spawn 命令，不需要 `cmd.exe` 包装。配置包本身见 [`plug
   "mcpServers": {
     "everything": {
       "command": "cmd.exe",
-      "args": ["/d", "/c", "npx", "-y", "everything-mcp-server"]
+      "args": ["/d", "/c", "npx", "-y", "dsh-everything-search-mcp"]
     }
   }
 }
@@ -159,13 +159,13 @@ VS Code 的顶层字段使用 `servers`。
 检查当前环境中的 Everything 连接状态：
 
 ```powershell
-npx -y everything-mcp-server doctor
+npx -y dsh-everything-search-mcp doctor
 ```
 
 直接在命令行运行查询：
 
 ```powershell
-npx -y everything-mcp-server search '{"requests": [{"query": "ext:pdf", "count": 5}]}'
+npx -y dsh-everything-search-mcp search '{"requests": [{"query": "ext:pdf", "count": 5}]}'
 ```
 
 ---

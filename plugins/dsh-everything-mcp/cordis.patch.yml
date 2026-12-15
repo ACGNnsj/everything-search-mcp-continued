@@ -2,7 +2,7 @@
 #
 # The row below mounts the MCP client bridge that ships inside DeepSeek Harness
 # (`@deepseek-ai/dsh-mcp-client`) and points it at the Everything search MCP
-# server (npm: everything-mcp-server) over stdio. Nothing else is added: no Host
+# server (npm: dsh-everything-search-mcp) over stdio. Nothing else is added: no Host
 # plugin, no web route, no state file.
 #
 # The upstream server's tools reach the model as `mcp__everything__<tool>`.
@@ -19,7 +19,7 @@
         command: npx
         args:
           - -y
-          - everything-mcp-server
+          - dsh-everything-search-mcp
         # The server answers from Everything's index; 60 s is already generous.
         # If you raise EVERYTHING_TIMEOUT_MS past it, raise this too.
         toolCallTimeoutMs: 60000

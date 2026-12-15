@@ -28,13 +28,13 @@ Add to your Codex configuration file (`%USERPROFILE%/.codex/config.toml` or proj
 ```toml
 [mcp_servers.everything]
 command = "cmd.exe"
-args = ["/d", "/c", "npx", "-y", "everything-mcp-server"]
+args = ["/d", "/c", "npx", "-y", "dsh-everything-search-mcp"]
 ```
 
 Or add via Codex CLI:
 
 ```powershell
-codex mcp add everything -- cmd.exe /d /c npx -y everything-mcp-server
+codex mcp add everything -- cmd.exe /d /c npx -y dsh-everything-search-mcp
 ```
 
 </details>
@@ -50,7 +50,7 @@ Add to your project's `opencode.json`:
   "mcp": {
     "everything": {
       "type": "local",
-      "command": ["cmd.exe", "/d", "/c", "npx", "-y", "everything-mcp-server"]
+      "command": ["cmd.exe", "/d", "/c", "npx", "-y", "dsh-everything-search-mcp"]
     }
   }
 }
@@ -89,7 +89,7 @@ The tools appear as `mcp__everything__search` and `mcp__everything__status`. To 
         serverName: everything
         transport: stdio
         command: npx
-        args: ['-y', 'everything-mcp-server']
+        args: ['-y', 'dsh-everything-search-mcp']
 ```
 
 DSH spawns commands directly, so no `cmd.exe` wrapper is needed. See [`plugins/dsh-everything-mcp`](plugins/dsh-everything-mcp) for the bundle itself.
@@ -106,7 +106,7 @@ Add to your MCP client configuration (e.g. `claude_desktop_config.json`):
   "mcpServers": {
     "everything": {
       "command": "cmd.exe",
-      "args": ["/d", "/c", "npx", "-y", "everything-mcp-server"]
+      "args": ["/d", "/c", "npx", "-y", "dsh-everything-search-mcp"]
     }
   }
 }
@@ -159,13 +159,13 @@ Default settings cover common local installations. Use `EVERYTHING_INSTANCE` for
 Test your Everything installation and backend connection:
 
 ```powershell
-npx -y everything-mcp-server doctor
+npx -y dsh-everything-search-mcp doctor
 ```
 
 Run queries from the command line:
 
 ```powershell
-npx -y everything-mcp-server search '{"requests": [{"query": "ext:pdf", "count": 5}]}'
+npx -y dsh-everything-search-mcp search '{"requests": [{"query": "ext:pdf", "count": 5}]}'
 ```
 
 ---

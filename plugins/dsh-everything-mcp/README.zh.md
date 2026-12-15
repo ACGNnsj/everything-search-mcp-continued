@@ -28,7 +28,7 @@ dsh plugin --profile <profile> add github:EcRal5t/everything-search-mcp#path:/pl
         serverName: everything
         transport: stdio
         command: npx
-        args: ['-y', 'everything-mcp-server']
+        args: ['-y', 'dsh-everything-search-mcp']
 ```
 
 ## 前置条件
