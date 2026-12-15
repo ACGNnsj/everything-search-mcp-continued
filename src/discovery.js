@@ -15,7 +15,7 @@ export async function discoverIpc(discovery, config, env = process.env, signal, 
   const arch = { x64: 'x64', ia32: 'x86', arm64: 'ARM64', arm: 'ARM' }[process.arch];
   const executable = env.EVERYTHING_ES_PATH || path.join(project, 'vendor', 'es', arch || process.arch, 'es.exe');
   try { await access(executable); }
-  catch { throw new AgentError('HELPER_NOT_FOUND', 'Install the bundled ES helper, or set EVERYTHING_ES_PATH to ES 1.1.0.38 or newer.'); }
+  catch { throw new AgentError('HELPER_NOT_FOUND', 'Install the bundled ES helper, or set EVERYTHING_ES_PATH to ES 1.1.1.40 or newer.'); }
 
   const explicit = env.EVERYTHING_INSTANCE !== undefined;
   const instances = explicit ? [env.EVERYTHING_INSTANCE] : [...new Set([...(discovery?.instances ?? []), '', '1.5a', '1.5'])];

@@ -1,6 +1,6 @@
 {
   "name": "dsh-everything-mcp",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Instant file and folder search on Windows with Everything (voidtools), right inside DeepSeek Harness.",
   "license": "MIT",
   "author": {
@@ -8,6 +8,10 @@
     "url": "https://github.com/EcRal5t"
   },
   "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/EcRal5t/everything-search-mcp.git",
@@ -30,16 +34,18 @@
   ],
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+    "dsh": "^0.3.0-rc.2"
   },
   "files": [
     "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
     "README.md",
     "README.zh.md",
     "LICENSE"
   ],
   "dsh": {
-    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
     }

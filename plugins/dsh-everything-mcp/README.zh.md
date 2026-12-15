@@ -46,7 +46,7 @@ dsh plugin --profile <profile> add github:EcRal5t/everything-search-mcp#path:/pl
 
 ## 说明
 
-- DSH 0.2.x 在启动时会先探测一次 stdio，所以服务进程会被 spawn 两次，无害。
+- DSH 0.3.x 在启动时会先探测一次 stdio，所以服务进程会被 spawn 两次，无害。
 - DSH 会清掉形似凭据的环境变量名（`/KEY|PASSWORD|SECRET|TOKEN/i`）和 `DSH_*`。需要 `EVERYTHING_PASSWORD` 时，写进这一行的 `env`，别指望父进程环境。
 - 想要 DSH 里的 `@文件` 补全？那是原生插件的事。本包刻意只当 MCP 桥，好让同一个服务在所有客户端里通用。
 

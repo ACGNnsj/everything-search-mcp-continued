@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Everything 搜索",
+    "description": "通过 stdio 把 Everything Search MCP 服务接入 DeepSeek Harness。助手得到两个只读工具 `mcp__everything__search` 和 `mcp__everything__status`，底层是 Windows 上 Everything 的索引：按名称、模式、大小或日期搜索文件与文件夹、分页查看结果、汇总文件大小，无需扫描磁盘。需要 Everything 1.4.1 或更高版本正在运行。服务自带 ES 工具，无需额外安装。关闭该组合包后工具消失；搜索功能仍可通过其他 MCP 客户端使用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

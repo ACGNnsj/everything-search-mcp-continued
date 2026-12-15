@@ -1,8 +1,8 @@
 # Third party notices
 
-The package bundles unmodified ES 1.1.0.38 executables for Windows x64, x86, ARM64 and ARM from voidtools.
+The package bundles unmodified ES 1.1.1.40 executables for Windows x64, x86, ARM64 and ARM from voidtools.
 
-- Source: https://github.com/voidtools/ES/tree/1.1.0.38
+- Source: https://github.com/voidtools/ES/tree/1.1.1.40
 - License: MIT, preserved in vendor/es/LICENSE.
 - Download URLs and SHA-256 hashes: vendor/es/manifest.json. These hashes identify the downloaded artifacts; they are not upstream signatures.
 

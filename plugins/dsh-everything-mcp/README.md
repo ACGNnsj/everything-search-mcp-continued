@@ -46,7 +46,7 @@ Manual alternative: add this row to the profile's `cordis.patch.yml`:
 
 ## Notes
 
-- On DSH 0.2.x the stdio transport is probed once at startup, so the server process is spawned twice. Harmless.
+- On DSH 0.3.x the stdio transport is probed once at startup, so the server process is spawned twice. Harmless.
 - DSH scrubs credential-shaped env names (`/KEY|PASSWORD|SECRET|TOKEN/i`) and `DSH_*`. If you need `EVERYTHING_PASSWORD`, put it in the row's `env` instead of the parent environment.
 - Want `@file` completion in DSH? That is a native plugin's job. This bundle deliberately stays a plain MCP bridge, so the same server works in every client.
 

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Everything search",
+    "description": "Adds the Everything Search MCP server to DeepSeek Harness over stdio. The assistant gets two read-only tools, `mcp__everything__search` and `mcp__everything__status`, backed by Everything's index on Windows: search files and folders by name, pattern, size, or date, page through results, and sum file sizes without scanning drives. Requires Everything 1.4.1 or newer running. The server ships its own ES helper, so nothing else needs installing. Turning the bundle off removes the tools; search still works through any other MCP client.",
+    "detail": "docs/DETAIL.md"
+  }
+}

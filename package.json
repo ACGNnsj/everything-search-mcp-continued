@@ -1,6 +1,6 @@
 {
   "name": "everything-mcp-server",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "Fast Windows file search MCP server powered by Everything",
   "mcpName": "io.github.EcRal5t/everything-search-mcp",
@@ -34,7 +34,7 @@
     "test:live": "node scripts/verify-live.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
     "zod": "4.6.7"
   },
   "license": "MIT",
