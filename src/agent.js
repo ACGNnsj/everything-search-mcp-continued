@@ -49,7 +49,16 @@ export class AgentClient {
       }
       const count = Math.min(input.count, this.config.maxResults);
       const query = composeQuery(input);
-      const data = await transport.request(input, count, query, combined);
+      let data;
+      try {
+        data = await transport.request(input, count, query, combined);
+      } catch (error) {
+        if (error instanceof AgentError && ['INSTANCE_NOT_FOUND', 'CONNECTION_FAILED', 'IPC_QUERY_FAILED'].includes(error.code)) {
+          // Allow next request to re-discover if Everything restarted or switched instance.
+          this.pending = null;
+        }
+        throw error;
+      }
       if (!count) return { total: data.totalResults, ...(sumSize ? { total_size_bytes: data.totalResults ? logicalBytes(await transport.totalSize(input, query, combined)) : 0, size_basis: 'indexed_logical' } : {}) };
       if (!data.results.length && input.offset < data.totalResults) throw new AgentError('INCOMPLETE_PAGE', 'Repeat the query or narrow its scope to obtain the remaining results.', true);
       const columns = metadata.filter(([field]) => input.fields.includes(field));

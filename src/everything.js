@@ -35,6 +35,21 @@ export function normalizeRoot(root) {
   return normalized.length > path.win32.parse(normalized).root.length ? normalized.replace(/\\+$/, '') : normalized;
 }
 
+function assertBalancedGroup(query) {
+  let depth = 0;
+  let inQuotes = false;
+  for (const ch of query) {
+    if (ch === '"') { inQuotes = !inQuotes; continue; }
+    if (inQuotes) continue;
+    if (ch === '<') depth += 1;
+    else if (ch === '>') {
+      depth -= 1;
+      if (depth < 0) throw new AgentError('INVALID_ARGUMENT', 'Unbalanced ">" in query when scoped by root or kind.');
+    }
+  }
+  if (depth !== 0) throw new AgentError('INVALID_ARGUMENT', 'Unbalanced "<" in query when scoped by root or kind.');
+}
+
 export function composeQuery(input) {
   const filters = [];
   if (input.root) {
@@ -45,7 +60,10 @@ export function composeQuery(input) {
   let query = input.query;
   // HTTP regex=1 disables all native filters. Use a scoped modifier instead.
   if (input.regex && query) query = `regex:"${query.replaceAll('"', '\\x22')}"`;
-  if (query) filters.push(filters.length ? `<${query}>` : query);
+  if (query) {
+    if (filters.length && !input.regex) assertBalancedGroup(query);
+    filters.push(filters.length ? `<${query}>` : query);
+  }
   return filters.join(' ');
 }
 

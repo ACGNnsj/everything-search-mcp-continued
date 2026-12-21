@@ -18,6 +18,7 @@ const row = (name, size, parent = 'C:\\Test') => ({ type: 'file', name, path: pa
 test('root and regex scopes preserve query grouping', () => {
   assert.equal(composeQuery(searchSchema.parse({ root: 'C:/Test', query: 'foo | bar' })), 'path:"C:\\Test\\" <foo | bar>');
   assert.equal(composeQuery(searchSchema.parse({ root: 'C:\\Test', recursive: false, query: '^foo "bar"$', regex: true })), 'parent:"C:\\Test" <regex:"^foo \\x22bar\\x22$">');
+  assert.throws(() => composeQuery(searchSchema.parse({ root: 'C:\\Work', kind: 'file', query: 'a> | <b' })), /Unbalanced/);
   assert.equal(normalizeRoot('\\\\server\\share\\folder'), '\\\\server\\share\\folder');
   assert.throws(() => normalizeRoot('C:\\Test" | ext:txt'));
 });

@@ -13,7 +13,7 @@ dsh plugin --profile <profile> add dsh-everything-mcp
 Or install straight from the repository:
 
 ```powershell
-dsh plugin --profile <profile> add github:EcRal5t/everything-search-mcp#path:/plugins/dsh-everything-mcp
+dsh plugin --profile <profile> add github:ACGNnsj/everything-search-mcp-continued#path:/plugins/dsh-everything-mcp
 ```
 
 Restart the profile afterwards. `pnpm` must be on `PATH` — the DSH plugin manager forwards to it.

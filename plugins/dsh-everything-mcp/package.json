@@ -1,6 +1,6 @@
 {
   "name": "dsh-everything-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Instant file and folder search on Windows with Everything (voidtools), right inside DeepSeek Harness.",
   "license": "MIT",
   "author": {
@@ -14,12 +14,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/EcRal5t/everything-search-mcp.git",
+    "url": "git+https://github.com/ACGNnsj/everything-search-mcp-continued.git",
     "directory": "plugins/dsh-everything-mcp"
   },
-  "homepage": "https://github.com/EcRal5t/everything-search-mcp/tree/main/plugins/dsh-everything-mcp#readme",
+  "homepage": "https://github.com/ACGNnsj/everything-search-mcp-continued/tree/main/plugins/dsh-everything-mcp#readme",
   "bugs": {
-    "url": "https://github.com/EcRal5t/everything-search-mcp/issues"
+    "url": "https://github.com/ACGNnsj/everything-search-mcp-continued/issues"
   },
   "keywords": [
     "dsh",

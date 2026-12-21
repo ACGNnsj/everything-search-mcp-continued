@@ -76,7 +76,7 @@ dsh plugin --profile <profile> add dsh-everything-mcp
 Or install straight from this repository:
 
 ```powershell
-dsh plugin --profile <profile> add github:EcRal5t/everything-search-mcp#path:/plugins/dsh-everything-mcp
+dsh plugin --profile <profile> add github:ACGNnsj/everything-search-mcp-continued#path:/plugins/dsh-everything-mcp
 ```
 
 The tools appear as `mcp__everything__search` and `mcp__everything__status`. To wire it by hand instead, add this row to the profile's `cordis.patch.yml`:
@@ -239,7 +239,7 @@ Check backend connectivity, Everything version, selected instance, and index sta
 ## Local Development
 
 ```powershell
-git clone https://github.com/EcRal5t/everything-search-mcp.git
+git clone https://github.com/ACGNnsj/everything-search-mcp-continued.git
 cd everything-search-mcp
 npm install
 npm test

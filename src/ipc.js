@@ -23,7 +23,11 @@ export class IpcTransport {
   }
   async call(args, signal, timeoutMs = this.timeoutMs) {
     const result = await this.runner(this.executable, ['-argv', '-code-page', '65001', '-instance', this.instance, ...args], { signal, timeoutMs, maxBytes: this.responseBytes });
-    if (result.code !== 0) throw new AgentError(result.code === 8 ? 'INSTANCE_NOT_FOUND' : result.code === 6 ? 'ES_VERSION_UNSUPPORTED' : 'IPC_QUERY_FAILED', `ES IPC request failed (exit ${result.code})`, true, 'Run dsh-everything-search-mcp doctor; check the instance, index readiness, helper version and process permissions.');
+    if (result.code !== 0) {
+      const detail = result.stderr?.trim().slice(0, 300);
+      const message = detail ? `ES IPC request failed (exit ${result.code}): ${detail}` : `ES IPC request failed (exit ${result.code})`;
+      throw new AgentError(result.code === 8 ? 'INSTANCE_NOT_FOUND' : result.code === 6 ? 'ES_VERSION_UNSUPPORTED' : 'IPC_QUERY_FAILED', message, true, 'Run dsh-everything-search-mcp doctor; check the instance, index readiness, helper version and process permissions.');
+    }
     return result.stdout;
   }
   async getVersion(signal) {
