@@ -1,6 +1,6 @@
 {
   "name": "dsh-everything-search-mcp",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "description": "Fast Windows file search MCP server powered by Everything",
   "mcpName": "io.github.EcRal5t/everything-search-mcp",

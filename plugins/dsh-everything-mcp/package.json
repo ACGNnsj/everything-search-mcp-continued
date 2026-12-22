@@ -1,6 +1,6 @@
 {
   "name": "dsh-everything-mcp",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Instant file and folder search on Windows with Everything (voidtools), right inside DeepSeek Harness.",
   "license": "MIT",
   "author": {

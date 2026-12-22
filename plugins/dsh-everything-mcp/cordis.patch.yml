@@ -19,7 +19,7 @@
         command: npx
         args:
           - -y
-          - dsh-everything-search-mcp@0.2.1
+          - dsh-everything-search-mcp@0.2.2
         # The server answers from Everything's index; 60 s is already generous.
         # If you raise EVERYTHING_TIMEOUT_MS past it, raise this too.
         toolCallTimeoutMs: 60000
