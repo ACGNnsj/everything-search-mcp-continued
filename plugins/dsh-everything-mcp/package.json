@@ -7,10 +7,13 @@
     "name": "EcRal5t",
     "url": "https://github.com/EcRal5t"
   },
+  "icon": "icon.svg",
   "type": "module",
   "exports": {
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
   },
   "repository": {
     "type": "git",
@@ -45,6 +48,10 @@
     "README.zh.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
